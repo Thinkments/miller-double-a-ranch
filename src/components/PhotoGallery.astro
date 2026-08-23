@@ -1,0 +1,73 @@
+---
+interface Props {
+  title?: string;
+  subtitle?: string;
+  limit?: number;
+}
+
+const {
+  title = "Ranch Life & Trophy Harvest Gallery",
+  subtitle = "A glimpse of the world-class wildlife, luxury lodge hospitality, and memorable harvests at Miller Double A Ranch.",
+  limit = 12
+} = Astro.props;
+
+// Curated high-res authentic photos from the ranch
+const galleryItems = [
+  { src: "/assets/ranch/ranch-photo-09.jpg", title: "Trophy Red Stag Bull Harvest", tag: "Trophy Stags" },
+  { src: "/assets/ranch/ranch-photo-03.jpg", title: "Texas Trophy Whitetail Buck", tag: "Whitetail" },
+  { src: "/assets/ranch/ranch-photo-04.jpg", title: "Monster Whitetail Genetics", tag: "Whitetail" },
+  { src: "/assets/ranch/ranch-photo-05.jpg", title: "Texas High Fence Whitetail", tag: "Whitetail" },
+  { src: "/assets/ranch/ranch-photo-10.jpg", title: "North Texas Bird & Dove Hunting", tag: "Game Bird" },
+  { src: "/assets/ranch/ranch-photo-12.jpg", title: "Safari Hunting & Gear", tag: "Field Gear" },
+  { src: "/assets/ranch/ranch-photo-13.jpg", title: "1-on-1 Guided Field Experience", tag: "Guiding" },
+  { src: "/assets/ranch/ranch-photo-15.jpg", title: "Sunrise Over North Texas Timber", tag: "Ranch Scenery" },
+  { src: "/assets/ranch/ranch-photo-18.jpg", title: "Executive Blinds & Senderos", tag: "Ranch Habitat" },
+  { src: "/assets/ranch/ranch-photo-19.jpg", title: "Giant Eland & Exotic Game", tag: "Exotics" },
+  { src: "/assets/ranch/ranch-photo-22.JPG", title: "Trophy Axis Deer in Hard Horn", tag: "Axis Deer" },
+  { src: "/assets/ranch/ranch-photo-23.jpg", title: "Lodge Gathering & Fireside Hospitality", tag: "Lodge Life" },
+  { src: "/assets/ranch/ranch-photo-27.jpg", title: "Trophy Whitetail Antlers", tag: "B&C Bucks" },
+  { src: "/assets/ranch/ranch-photo-28.jpg", title: "Texas Blackbuck Antelope", tag: "Blackbuck" },
+  { src: "/assets/ranch/ranch-photo-29.jpg", title: "Aoudad Barbary Sheep Pursuit", tag: "Aoudad" },
+  { src: "/assets/ranch/ranch-photo-32.jpg", title: "Family Photo Safari & Wildlife Meet", tag: "Safari & Family" },
+];
+
+const displayItems = galleryItems.slice(0, limit);
+---
+
+<div class="space-y-8">
+  <div class="text-center max-w-3xl mx-auto">
+    <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-950/70 border border-amber-800/60 px-3 py-1 rounded-full">
+      Authentic Ranch Photography
+    </span>
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-100 mt-3">
+      {title}
+    </h2>
+    <p class="text-stone-300 text-xs sm:text-base mt-2 leading-relaxed">
+      {subtitle}
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    {displayItems.map((item) => (
+      <div class="group relative rounded-2xl overflow-hidden bg-stone-900 border border-stone-800 hover:border-amber-700/60 shadow-xl transition-all duration-300 hover:-translate-y-1">
+        <div class="aspect-[4/3] overflow-hidden bg-stone-950">
+          <img
+            src={item.src}
+            alt={item.title}
+            loading="lazy"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            onerror="this.src='/assets/hero.jpg'"
+          />
+        </div>
+        <div class="p-4 bg-gradient-to-t from-stone-950 via-stone-950/90 to-stone-900/90">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-amber-400 bg-amber-950/80 px-2 py-0.5 rounded border border-amber-900/50">
+            {item.tag}
+          </span>
+          <h3 class="font-serif text-sm font-semibold text-stone-100 mt-2 line-clamp-1 group-hover:text-amber-200 transition-colors">
+            {item.title}
+          </h3>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>

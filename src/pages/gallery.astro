@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import VideoSection from '../components/VideoSection.astro';
+import PhotoGallery from '../components/PhotoGallery.astro';
+import BookingForm from '../components/BookingForm.astro';
+---
+
+<BaseLayout
+  title="Photo & Video Gallery | Miller Double A Ranch Texas Hunts"
+  description="Explore authentic photo and video galleries from Miller Double A Ranch in Decatur, Texas. Trophy whitetails, exotics, 5-star lodge, and 1,700-acre ranch tours."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-950/70 border border-amber-800/60 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-4">
+        Visual Showcase
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Ranch Photography & Video Tour
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed">
+        Experience the majestic wildlife, luxury accommodations, and trophy harvests captured across our 1,700+ acres in Wise County, Texas.
+      </p>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="py-16 bg-stone-900/60 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <VideoSection />
+    </div>
+  </section>
+
+  <!-- Full Photo Gallery -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <PhotoGallery limit={16} />
+    </div>
+  </section>
+
+  <!-- Booking CTA -->
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <BookingForm
+        title="Experience Miller Double A Ranch in Person"
+        subtitle="Reserve your trophy hunt dates or family safari retreat."
+      />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,369 @@
+{
+  "videos": [
+    "https://vimeo.com/588537697/b7d3ace139",
+    "https://www.youtube.com/embed/$1",
+    "https://vimeo.com/588537697"
+  ],
+  "images": [
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1629240524292-HTH1KW2TT7TV5ZNWSSOV/unsplash-image-6zoykqQnbpI.jpg",
+      "localPath": "/assets/ranch/ranch-photo-01.jpg",
+      "filename": "ranch-photo-01.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621447555540-LZJYM4NB56FKVH4REAMO/72487309_2448855758729226_2214557701290065920_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-02.jpg",
+      "filename": "ranch-photo-02.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1619108483197-SJ6TRE2BSZV0KZ47X88O/83999148_2552453045036163_1395064845857980416_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-03.jpg",
+      "filename": "ranch-photo-03.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621448204112-6CBLSWSF3WOBGF71XUGD/27336375_2049900191958120_3983959894961547916_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-04.jpg",
+      "filename": "ranch-photo-04.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622572308148-GABD7397MQYY38L3R2HI/Hunt-Wear-2018-lead_190104_121850.jpg",
+      "localPath": "/assets/ranch/ranch-photo-05.jpg",
+      "filename": "ranch-photo-05.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621548503387-YYO2WLC4HGS0OJ0GE9IT/unsplash-image-pZxFmAUjPQ8.jpg",
+      "localPath": "/assets/ranch/ranch-photo-06.jpg",
+      "filename": "ranch-photo-06.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1629229453240-J89LU4FFKUA42EVREXY9/unsplash-image-hbwdmqcmP6k.jpg",
+      "localPath": "/assets/ranch/ranch-photo-07.jpg",
+      "filename": "ranch-photo-07.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622659034165-70X6M1NC861M7XCJFBTN/Stag+harvest+4.jpg",
+      "localPath": "/assets/ranch/ranch-photo-08.jpg",
+      "filename": "ranch-photo-08.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622559386617-Z1NIVZRKTUIFBKGRQWCT/Dove-HuntinglLG4F4553-2.jpg",
+      "localPath": "/assets/ranch/ranch-photo-09.jpg",
+      "filename": "ranch-photo-09.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622570096965-MOP0KDNYYC75BLIYE33X/Merkel_Mood_Doppelbuechse_160AE_02_1200x900.jpg",
+      "localPath": "/assets/ranch/ranch-photo-10.jpg",
+      "filename": "ranch-photo-10.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622569492531-0VD9JO2DUBQZCNT99WQA/IMG8574MAR.jpg",
+      "localPath": "/assets/ranch/ranch-photo-11.jpg",
+      "filename": "ranch-photo-11.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622566900253-LIUVIUUVECYQFLER3A7O/jrigby-6912-%287-of-9%29.jpg",
+      "localPath": "/assets/ranch/ranch-photo-12.jpg",
+      "filename": "ranch-photo-12.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622566070144-A9XNS7QCBQCDSVTQO79R/jrigby-6912-%289-of-9%29.jpg",
+      "localPath": "/assets/ranch/ranch-photo-13.jpg",
+      "filename": "ranch-photo-13.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621265456707-I6JEM8L66L9LTH3TVKY9/unsplash-image-LltzcvrRArQ.jpg",
+      "localPath": "/assets/ranch/ranch-photo-14.jpg",
+      "filename": "ranch-photo-14.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622566632385-0RQXCE9MLDRBW5AVRBTH/Hunters_Sunrise.jpg",
+      "localPath": "/assets/ranch/ranch-photo-15.jpg",
+      "filename": "ranch-photo-15.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621526404792-PNZC4VNFP917IVTSEYR9/unsplash-image-DVRXFIH42d0.jpg",
+      "localPath": "/assets/ranch/ranch-photo-16.jpg",
+      "filename": "ranch-photo-16.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621022624655-RTZRXUHPDKO0A45YYDTW/unsplash-image-GU_QjaxW00g.jpg",
+      "localPath": "/assets/ranch/ranch-photo-17.jpg",
+      "filename": "ranch-photo-17.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622569036885-N76MQ25K8TNB4G1OTJ4N/IMG8572MAR.jpg",
+      "localPath": "/assets/ranch/ranch-photo-18.jpg",
+      "filename": "ranch-photo-18.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622567344056-N10SC0IM57DSHI7M1HC9/eland-lord-derby-taxidermy_EL101-1.jpg",
+      "localPath": "/assets/ranch/ranch-photo-19.jpg",
+      "filename": "ranch-photo-19.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621539929448-X4UXHBTM0QCQXL827LGX/KSNHDDAD6VDR3F7VDNPIMHM4FE.jpg",
+      "localPath": "/assets/ranch/ranch-photo-20.jpg",
+      "filename": "ranch-photo-20.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622568430633-TY65BNR4PYJKNC9DG3HP/sand3.jpg",
+      "localPath": "/assets/ranch/ranch-photo-21.jpg",
+      "filename": "ranch-photo-21.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622582253742-7NY0SK6HFD76PHQ19A5G/IMG_8668.JPG",
+      "localPath": "/assets/ranch/ranch-photo-22.JPG",
+      "filename": "ranch-photo-22.JPG"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621602313-CTSLGG1BWMJPK9ZOW8MF/IMG_7999.jpg",
+      "localPath": "/assets/ranch/ranch-photo-23.jpg",
+      "filename": "ranch-photo-23.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621589378-VNFXHBKUWDXB567OO97A/IMG_8221.JPEG",
+      "localPath": "/assets/ranch/ranch-photo-24.JPEG",
+      "filename": "ranch-photo-24.JPEG"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621606589-NCKLXCQACLQJGFWXBFDS/Facetune_05-10-2024-09-53-23.jpg",
+      "localPath": "/assets/ranch/ranch-photo-25.jpg",
+      "filename": "ranch-photo-25.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621648802-5U2ERRQL6Q19778DGWMC/Facetune_25-10-2024-17-04-33.jpg",
+      "localPath": "/assets/ranch/ranch-photo-26.jpg",
+      "filename": "ranch-photo-26.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621648027-ND3J9D1VIF9MI4BZTFDD/IMG_0030.jpg",
+      "localPath": "/assets/ranch/ranch-photo-27.jpg",
+      "filename": "ranch-photo-27.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621674256-2ZF331EEPHXM6KKYHPOL/IMG_0256.jpg",
+      "localPath": "/assets/ranch/ranch-photo-28.jpg",
+      "filename": "ranch-photo-28.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621654466-W4NWRX6S1B1IISNP6Z6K/IMG_0344.jpg",
+      "localPath": "/assets/ranch/ranch-photo-29.jpg",
+      "filename": "ranch-photo-29.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621662296-EL52TRRMLSCJJ7KNOHOZ/IMG_0392.jpg",
+      "localPath": "/assets/ranch/ranch-photo-30.jpg",
+      "filename": "ranch-photo-30.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621679107-31JOETX6EZ8FRC0Q89I9/IMG_0631.jpg",
+      "localPath": "/assets/ranch/ranch-photo-31.jpg",
+      "filename": "ranch-photo-31.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621686346-2QEP0EU9817VFX40T91Q/IMG_0656.jpg",
+      "localPath": "/assets/ranch/ranch-photo-32.jpg",
+      "filename": "ranch-photo-32.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621701773-A7QV9OAS2W09Z1B01CQF/IMG_0806.jpg",
+      "localPath": "/assets/ranch/ranch-photo-33.jpg",
+      "filename": "ranch-photo-33.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621702665-HLW4KDTAYHPKOXH7LHAF/IMG_0812.jpg",
+      "localPath": "/assets/ranch/ranch-photo-34.jpg",
+      "filename": "ranch-photo-34.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621719491-LXADC4O74R6W8NDLM7M4/IMG_1002.jpg",
+      "localPath": "/assets/ranch/ranch-photo-35.jpg",
+      "filename": "ranch-photo-35.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621721398-LRATAQMM2NN334GQUNEQ/IMG_1441.jpg",
+      "localPath": "/assets/ranch/ranch-photo-36.jpg",
+      "filename": "ranch-photo-36.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621728657-PDRHO0OGPZ731YT2YPEK/IMG_2631.jpg",
+      "localPath": "/assets/ranch/ranch-photo-37.jpg",
+      "filename": "ranch-photo-37.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621739243-RIFYC4WNG7E6AAIC2348/IMG_2800_Facetune_04-12-2020-13-59-08.jpg",
+      "localPath": "/assets/ranch/ranch-photo-38.jpg",
+      "filename": "ranch-photo-38.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621734689-URTDNUCP4B24JN0IRWHK/IMG_2904.jpg",
+      "localPath": "/assets/ranch/ranch-photo-39.jpg",
+      "filename": "ranch-photo-39.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621746081-00WZRZVYZ124REP9OWX8/IMG_3208.jpg",
+      "localPath": "/assets/ranch/ranch-photo-40.jpg",
+      "filename": "ranch-photo-40.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621749067-GFDX744J6WQAFOL1BEQU/IMG_3705.jpg",
+      "localPath": "/assets/ranch/ranch-photo-41.jpg",
+      "filename": "ranch-photo-41.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621754517-Y1536XO7K0KOIU2B5GV7/IMG_4265.jpg",
+      "localPath": "/assets/ranch/ranch-photo-42.jpg",
+      "filename": "ranch-photo-42.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621758612-0UPSGC74GMXRSGYIS7O2/IMG_4275.jpg",
+      "localPath": "/assets/ranch/ranch-photo-43.jpg",
+      "filename": "ranch-photo-43.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621761545-FK4FRVQL1DK2WN1C9QRJ/IMG_5169_Facetune_21-10-2021-20-49-16.jpg",
+      "localPath": "/assets/ranch/ranch-photo-44.jpg",
+      "filename": "ranch-photo-44.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621778016-9U4U6ALA8SFA0R5HAXVB/IMG_5569_Facetune_01-12-2021-16-19-54.jpg",
+      "localPath": "/assets/ranch/ranch-photo-45.jpg",
+      "filename": "ranch-photo-45.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621771652-O6ITA1CQOP399MCXS6BQ/IMG_5577_Facetune_02-12-2021-11-11-18.jpg",
+      "localPath": "/assets/ranch/ranch-photo-46.jpg",
+      "filename": "ranch-photo-46.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621778108-PWUZOMT5IIV5VZNTRY9I/IMG_6521.jpg",
+      "localPath": "/assets/ranch/ranch-photo-47.jpg",
+      "filename": "ranch-photo-47.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1757621786361-JA6GJ52KBY3DFF8ZS0VH/IMG_6537.jpg",
+      "localPath": "/assets/ranch/ranch-photo-48.jpg",
+      "filename": "ranch-photo-48.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622581677308-3E0AZG96YWV31KY5BIEV/IMG_4016.JPG",
+      "localPath": "/assets/ranch/ranch-photo-49.JPG",
+      "filename": "ranch-photo-49.JPG"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1629229808217-ETFI6KWKP09QGYJSXF86/unsplash-image-3wzps8KbdCQ.jpg",
+      "localPath": "/assets/ranch/ranch-photo-50.jpg",
+      "filename": "ranch-photo-50.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1619108477590-KEZH29S7PX4XMODCENHK/42821324_2208135212801283_5610296499209502720_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-51.jpg",
+      "filename": "ranch-photo-51.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1619108474829-F4X22WO5FKWYQNK6CX8Y/41457271_2198594560422015_4257051011178299392_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-52.jpg",
+      "filename": "ranch-photo-52.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1619108477903-CVWOPIN8US2GQSD40EVG/42824083_2208135266134611_4782181127563509760_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-53.jpg",
+      "filename": "ranch-photo-53.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621554483365-CJQ0TL5EPXKMM9ZCV8XI/Logo+M3.png",
+      "localPath": "/assets/ranch/ranch-photo-54.png",
+      "filename": "ranch-photo-54.png"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1620854159280-QGWAYIM74UISMAD6P26O/42731829_2208135449467926_6049898788640784384_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-55.jpg",
+      "filename": "ranch-photo-55.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1619108476926-BK9KY8VI88J8G5PUQ5QD/42784067_2208135216134616_837602756834361344_n.jpg",
+      "localPath": "/assets/ranch/ranch-photo-56.jpg",
+      "filename": "ranch-photo-56.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1620852372851-UB6K4JNCEIG35M642MKD/bun8-1024x683.jpg",
+      "localPath": "/assets/ranch/ranch-photo-57.jpg",
+      "filename": "ranch-photo-57.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1620857747160-QRSULQ24PFLMH63B8R01/unsplash-image-hbwdmqcmP6k.jpg",
+      "localPath": "/assets/ranch/ranch-photo-58.jpg",
+      "filename": "ranch-photo-58.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1620857729347-2XW0QYS1O6X2VBFYFWGL/unsplash-image-6UeBe2HqziA.jpg",
+      "localPath": "/assets/ranch/ranch-photo-59.jpg",
+      "filename": "ranch-photo-59.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1620857763716-1CB0L0KY48C7HS97L3VT/unsplash-image-bRqsXcEcKFw.jpg",
+      "localPath": "/assets/ranch/ranch-photo-60.jpg",
+      "filename": "ranch-photo-60.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1622586233157-R6HS9FTBJ5GI42J2B7Q9/IMG_2999.JPG",
+      "localPath": "/assets/ranch/ranch-photo-61.JPG",
+      "filename": "ranch-photo-61.JPG"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621027398346-DV2QF42P4LYQ9EK0GWR8/unsplash-image-3wzps8KbdCQ.jpg",
+      "localPath": "/assets/ranch/ranch-photo-62.jpg",
+      "filename": "ranch-photo-62.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621027435253-F0PRBBU1UHW26788I7XQ/unsplash-image-JvfpHgIHmCQ.jpg",
+      "localPath": "/assets/ranch/ranch-photo-63.jpg",
+      "filename": "ranch-photo-63.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621027478723-TSXW23UIROJK5CLWSGZ0/unsplash-image-UZVBTHZAZ0E.jpg",
+      "localPath": "/assets/ranch/ranch-photo-64.jpg",
+      "filename": "ranch-photo-64.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621291555318-WR1QMKW5ZSDO79W4I4OI/unsplash-image-9ZJOs9hmuKs.jpg",
+      "localPath": "/assets/ranch/ranch-photo-65.jpg",
+      "filename": "ranch-photo-65.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621030444242-FAF781V1JHKU3Y4709IH/image-asset.jpeg",
+      "localPath": "/assets/ranch/ranch-photo-66.jpeg",
+      "filename": "ranch-photo-66.jpeg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621030285221-43XCNQ8SDYPVKVDUVJ4O/IMG_1912%5B949%5D%5B1%5D.jpg",
+      "localPath": "/assets/ranch/ranch-photo-67.jpg",
+      "filename": "ranch-photo-67.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621612397414-F49B2FGRAZI4PHN2G5G6/unsplash-image-RJTylLojAI4.jpg",
+      "localPath": "/assets/ranch/ranch-photo-68.jpg",
+      "filename": "ranch-photo-68.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1629999558035-65OOEZ0RRDUL06X8HP74/unsplash-image-6zoykqQnbpI.jpg",
+      "localPath": "/assets/ranch/ranch-photo-69.jpg",
+      "filename": "ranch-photo-69.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621531073169-7W97AQ5PX5QLCCIGQHZ4/unsplash-image-FxYhA-6Cnnk.jpg",
+      "localPath": "/assets/ranch/ranch-photo-70.jpg",
+      "filename": "ranch-photo-70.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621531059074-EE67CAFHYGCHA4MA026T/unsplash-image-sVGGFgg_ZHE.jpg",
+      "localPath": "/assets/ranch/ranch-photo-71.jpg",
+      "filename": "ranch-photo-71.jpg"
+    },
+    {
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/607f1c55ce97fa19f91b4f2e/1621531037720-OYNSWW4A5O8494F2VT5L/IMAG1504-e1529506431633.jpg",
+      "localPath": "/assets/ranch/ranch-photo-72.jpg",
+      "filename": "ranch-photo-72.jpg"
+    }
+  ]
+}

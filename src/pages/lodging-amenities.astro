@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BookingForm from '../components/BookingForm.astro';
+import PhotoGallery from '../components/PhotoGallery.astro';
 
 const amenities = [
   {
@@ -81,7 +82,14 @@ const amenities = [
     </div>
   </section>
 
-  <section class="py-16 bg-stone-950">
+  <!-- Lodge & Amenities Gallery -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <PhotoGallery title="Lodge Grounds & Guest Amenities Gallery" subtitle="Take a visual tour of our private master suites, chef dining, walk-in coolers, and lakeside deck." limit={8} />
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <BookingForm
         title="Reserve Your Stay & Hunt Dates"
