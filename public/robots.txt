@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.millerdoublearanch.com/sitemap-index.xml

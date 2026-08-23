@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookingForm from '../../components/BookingForm.astro';
+import PricingTable from '../../components/PricingTable.astro';
+import FAQAccordion from '../../components/FAQAccordion.astro';
+
+const blackbuckFAQs = [
+  {
+    question: "What horn length qualifies as a trophy blackbuck?",
+    answer: "A mature trophy blackbuck male carries ringed spiral horns measuring 18 to 22+ inches with 3 to 5 full twists, paired with a dark black-and-white breeding cape."
+  },
+  {
+    question: "What is the best time of year to hunt blackbuck in Texas?",
+    answer: "Blackbuck can be hunted year-round. They darken into their deepest pitch-black breeding coloration in spring and summer, making those months exceptional for cape quality."
+  },
+  {
+    question: "How challenging is a blackbuck hunt?",
+    answer: "Blackbuck possess keen vision and stay alert in open pastures. Our guides utilize safari-style scouting and terrain features to close the distance for ethical 150- to 250-yard rifle shots."
+  }
+];
+---
+
+<BaseLayout
+  title="Texas Blackbuck Antelope Hunts | Trophy Spiral Horn Packages"
+  description="Hunt trophy blackbuck antelope in North Texas. Heavy spiral horns (18 to 22+ inch), dark capes, 1-on-1 guided spot-and-stalk packages in Wise County near DFW."
+>
+  <!-- Hero Section -->
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/pricing-packages" class="hover:underline">Guided Hunts</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Blackbuck Antelope</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Texas Blackbuck Antelope Hunting
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Pursue gold-medal class blackbuck antelope featuring heavy, ringed spiral horns stretching 18 to 22+ inches and striking contrast capes across Wise County terrain.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 18"–22"+ Spiral Horns (3–5 Twists)</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Year-Round Season</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Safari Spot-and-Stalk</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; TPWD 5-Day Special License</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              Iconic Spiral Horn Safari in North Texas
+            </h2>
+            <p>
+              Originally from India and Pakistan, the blackbuck antelope (*Antilope cervicapra*) is one of the fastest and most visually spectacular game animals in the world. Mature dominant males develop charcoal-to-jet-black coats with pure white bellies and eye rings.
+            </p>
+            <p class="mt-4">
+              At Miller Double A Ranch, our selective breeding and high-protein nutrition programs foster extraordinary horn length and heavy horn bases with 3, 4, and even 5 complete spiral twists.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-stone-950 border border-amber-900/50">
+            <h3 class="font-serif text-xl font-bold text-amber-200 mb-3">
+              Taxidermy Cape Care & Meat Preparation
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-300">
+              The high contrast of a trophy blackbuck makes for one of the most stunning shoulder mounts in hunting. Our pro staff carefully tubes or dorsal-cuts the cape according to your taxidermist's preferred specifications, salting and chilling immediately in our walk-in cooler facility.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <BookingForm
+            title="Book Blackbuck Hunt"
+            subtitle="Combine with Whitetail or Axis packages."
+            defaultSpecies="blackbuck"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="font-serif text-3xl font-bold text-stone-100">
+          Blackbuck Hunting Packages
+        </h2>
+      </div>
+      <PricingTable highlightSpecies="exotics" />
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Blackbuck Antelope FAQs
+      </h2>
+      <FAQAccordion faqs={blackbuckFAQs} />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookingForm from '../../components/BookingForm.astro';
+import PricingTable from '../../components/PricingTable.astro';
+import FAQAccordion from '../../components/FAQAccordion.astro';
+
+const stagFAQs = [
+  {
+    question: "When is the Red Stag roar season in Texas?",
+    answer: "The Red Stag roar (rutting season) typically kicks off in late August and runs through October. During this period, massive stags aggressively vocalize and defend harems."
+  },
+  {
+    question: "How large are trophy Red Stag antlers?",
+    answer: "Trophy Red Stag bulls feature heavy main beams with multi-point antler crowns (tops), brow tines, and bez tines that can reach 300 to 400+ SCI inches."
+  },
+  {
+    question: "How does Red Stag venison compare to Elk?",
+    answer: "Red Stag venison is exceptionally tender, deeply flavorful, and very similar in taste and texture to Rocky Mountain Elk, providing 150 to 200+ lbs of premium boneless meat."
+  }
+];
+---
+
+<BaseLayout
+  title="Texas Red Stag Trophy Hunts | Roar Season Hunting Packages DFW"
+  description="Experience European-style Red Stag trophy hunts in North Texas. Heavy antler crowns, roaring season bugles, 5-star lodge dining near Dallas Fort Worth."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/pricing-packages" class="hover:underline">Guided Hunts</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Red Stag Hunts</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Texas Red Stag Trophy Hunting
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Experience the heart-pounding roar of royal Red Stags echoing across the North Texas timber. Heavy antler crowns, spot-and-stalk tactics, and world-class table venison.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Heavy Multi-Point Antler Crowns</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Prime Roar Season: Aug – Oct</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 400–600 lb Trophy Bulls</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 45 Min from DFW</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              The European Monarch in North Texas
+            </h2>
+            <p>
+              The Red Deer (*Cervus elaphus*), or Red Stag, is celebrated across the world as royal game. At Miller Double A Ranch, our stags possess superior European and New Zealand bloodlines, growing massive antler beams with intricate multi-point crowns atop each antler.
+            </p>
+            <p class="mt-4">
+              During the autumn roar, mature bulls become highly territorial. Listening to their deep gutteral roars in the crisp morning fog creates an unforgettable hunting atmosphere unmatched outside of Scotland or New Zealand.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-stone-950 border border-amber-900/50">
+            <h3 class="font-serif text-xl font-bold text-amber-200 mb-3">
+              Comprehensive Game Care & Meat Yield
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-300">
+              A mature Red Stag bull produces substantial quantities of premium gourmet venison. Our staff handles all skinning, cape preparation for shoulder mounts, and butcher-ready quartering in our walk-in cooling facility.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <BookingForm
+            title="Book Red Stag Hunt"
+            subtitle="Roar season dates are strictly limited."
+            defaultSpecies="red-stag"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="font-serif text-3xl font-bold text-stone-100">
+          Red Stag Package Rates
+        </h2>
+      </div>
+      <PricingTable highlightSpecies="exotics" />
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Red Stag Hunting FAQs
+      </h2>
+      <FAQAccordion faqs={stagFAQs} />
+    </div>
+  </section>
+</BaseLayout>

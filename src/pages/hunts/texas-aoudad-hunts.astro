@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookingForm from '../../components/BookingForm.astro';
+import PricingTable from '../../components/PricingTable.astro';
+import FAQAccordion from '../../components/FAQAccordion.astro';
+
+const aoudadFAQs = [
+  {
+    question: "What makes a trophy Aoudad ram?",
+    answer: "A trophy Aoudad (Barbary sheep) ram features sweeping, heavy-mass horns measuring 28 to 32+ inches, heavy horn bases (11 to 13 inch circumference), and long flowing chest chaps that brush the ground."
+  },
+  {
+    question: "What rifle calibers are recommended for Aoudad sheep?",
+    answer: "Aoudad are exceptionally tough, heavy-boned animals weighing 250 to 300+ lbs. We recommend .300 Win Mag, .30-06, 7mm Rem Mag, or .308 Win with heavy controlled-expansion bonded bullets."
+  },
+  {
+    question: "What terrain will we hunt on the ranch?",
+    answer: "Our aoudad hunts traverse rugged rocky ridges, oak bluffs, and cedar canyon draws in Wise County that test your glassing skills and spot-and-stalk capabilities."
+  }
+];
+---
+
+<BaseLayout
+  title="Texas Aoudad Hunts | Trophy Barbary Sheep Guided Packages"
+  description="Guided trophy Aoudad sheep hunts in North Texas. Heavy 28 to 32+ inch rams, sweeping chest chaps, rugged spot-and-stalk terrain, and all-inclusive lodging."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/pricing-packages" class="hover:underline">Guided Hunts</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Aoudad Sheep Hunts</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Trophy Aoudad (Barbary Sheep) Hunting in Texas
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Test your mountain hunting mettle against North Africa's legendary wild sheep. Massive sweeping horns, heavy bases, long chest chaps, and challenging spot-and-stalk adventures.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 28"–32"+ Heavy Rams</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Long Flowing Chest Chaps</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Spot-and-Stalk Glassing</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Year-Round / Prime Fall & Winter</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              Rugged Terrain, Exceptional Optics & Heavy Ballistics
+            </h2>
+            <p>
+              Aoudad (*Ammotragus lervia*) are widely regarded as one of the most rewarding big game animals to hunt in North America. Possessing extraordinary eyesight and climbing agility, a mature ram blends effortlessly into limestone bluffs and cedar terrain.
+            </p>
+            <p class="mt-4">
+              Our guides spend countless hours glassing ridgelines with high-magnification optics to spot bachelor groups and dominant herd rams. Hunters can expect dynamic stalks across North Texas canyon topography, setting up for precision 150- to 300-yard shots.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-stone-950 border border-amber-900/50">
+            <h3 class="font-serif text-xl font-bold text-amber-200 mb-3">
+              Shoulder & Life-Size Taxidermy Preparation
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-300">
+              The magnificent chest chaps (hair running from the throat down between the front legs) make Aoudad mounts world-renowned. Our staff takes extra care during field caping to preserve the full brisket chaps and horn sheaths for life-size or pedestal wall taxidermy mounts.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <BookingForm
+            title="Book Aoudad Hunt"
+            subtitle="Prime sheep dates available."
+            defaultSpecies="aoudad"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="font-serif text-3xl font-bold text-stone-100">
+          Aoudad Guided Package Pricing
+        </h2>
+      </div>
+      <PricingTable highlightSpecies="exotics" />
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Aoudad Hunting FAQs
+      </h2>
+      <FAQAccordion faqs={aoudadFAQs} />
+    </div>
+  </section>
+</BaseLayout>

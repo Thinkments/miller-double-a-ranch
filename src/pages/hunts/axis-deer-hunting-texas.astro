@@ -1,0 +1,126 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookingForm from '../../components/BookingForm.astro';
+import PricingTable from '../../components/PricingTable.astro';
+import FAQAccordion from '../../components/FAQAccordion.astro';
+
+const axisFAQs = [
+  {
+    question: "When is the best time of year to hunt trophy Axis deer in Texas?",
+    answer: "While hard-horned axis bucks can be harvested year-round at Miller Double A Ranch, peak roaring and rutting activity occurs from late May through August when temperatures rise."
+  },
+  {
+    question: "What horn size qualifies as a trophy axis buck?",
+    answer: "A mature trophy axis buck typically features main antler beams measuring 30 to 35+ inches, with deep outer curves and heavy caudal tines."
+  },
+  {
+    question: "Is Axis deer meat really that good?",
+    answer: "Yes, Axis venison is considered by culinary chefs and hunters to be the best wild game meat available. It is exceptionally tender, mild, and contains less than 1% fat."
+  },
+  {
+    question: "What Texas hunting license do I need for an Axis deer hunt?",
+    answer: "Non-resident hunters require only a Non-Resident 5-Day Special Hunting License (Type 157) from TPWD, which costs around $48."
+  }
+];
+---
+
+<BaseLayout
+  title="Axis Deer Hunting Texas | Year-Round Trophy Axis Buck Hunts"
+  description="Experience year-round trophy axis deer hunting in Texas near Dallas Fort Worth. 30 to 35+ inch trophy bucks, spot-and-stalk safari hunts, and 5-star lodging."
+>
+  <!-- Hero Section -->
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/pricing-packages" class="hover:underline">Guided Hunts</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Axis Deer Hunting</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Year-Round Trophy Axis Deer Hunting in Texas
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Hunt magnificent 30"+ spotted axis bucks across the oak ridges of North Texas. No closed seasons, thrilling summer rut hunting, and the finest table venison in North America.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 30"–35"+ Main Beams</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Year-Round / Peak Summer Rut</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Spot-and-Stalk & Blind Hunts</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; $48 Non-Resident TPWD License</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Details -->
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              The Ultimate Off-Season Texas Trophy Hunt
+            </h2>
+            <p>
+              When autumn whitetail season ends, the excitement at Miller Double A Ranch is just getting started. Axis deer (Cervus axis) are free-ranging exotics in Texas with no bag limits or seasonal restrictions.
+            </p>
+            <p class="mt-4">
+              With their striking rust-colored hides covered in permanent white spots and towering three-tine antler beams, trophy axis bucks make stunning pedestal and shoulder mounts. During the peak summer rut (May through August), bucks emit loud, elk-like bugles as they challenge rivals and gather does.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-xl bg-stone-950 border border-stone-800">
+              <strong class="text-amber-300 block font-serif text-base mb-1">Spot-and-Stalk Pursuits</strong>
+              Glassing open meadows and slipping down cedar creek draws for close-range rifle or archery encounters.
+            </div>
+            <div class="p-5 rounded-xl bg-stone-950 border border-stone-800">
+              <strong class="text-amber-300 block font-serif text-base mb-1">Superior Table Quality</strong>
+              Axis meat is celebrated as the cleanest, most delicious red meat in the world—low cholesterol and ultra-tender.
+            </div>
+          </div>
+
+          <!-- Educational Cross-Link -->
+          <div class="p-4 rounded-xl bg-amber-950/30 border border-amber-800/40 text-xs sm:text-sm">
+            <strong class="text-amber-300 block mb-1">Read our comprehensive species breakdown:</strong>
+            Explore the <a href="/blog/ultimate-guide-to-year-round-axis-deer-hunting-in-texas" class="text-amber-400 underline font-semibold hover:text-amber-300">Ultimate Guide to Year-Round Axis Deer Hunting in Texas</a>.
+          </div>
+        </div>
+
+        <div>
+          <BookingForm
+            title="Reserve Axis Hunt"
+            subtitle="Prime summer and fall dates fill rapidly."
+            defaultSpecies="axis"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <h2 class="font-serif text-3xl font-bold text-stone-100">
+          Axis Hunting Package Rates
+        </h2>
+      </div>
+      <PricingTable highlightSpecies="exotics" />
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Axis Deer Hunting FAQs
+      </h2>
+      <FAQAccordion faqs={axisFAQs} />
+    </div>
+  </section>
+</BaseLayout>

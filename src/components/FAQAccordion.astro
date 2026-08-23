@@ -1,0 +1,74 @@
+---
+interface FAQItem {
+  question: string;
+  answer: string;
+}
+
+interface Props {
+  faqs?: FAQItem[];
+}
+
+const defaultFAQs: FAQItem[] = [
+  {
+    question: "What hunting licenses are required to hunt at Miller Double A Ranch?",
+    answer: "Texas residents need a valid Texas Resident Hunting License. Non-residents hunting native game (Whitetail) require a Non-Resident General Hunting License, while non-residents hunting only exotic species need a valid Non-Resident 5-Day Special Hunting License from TPWD."
+  },
+  {
+    question: "What is included in a guided hunt package at Miller Double A Ranch?",
+    answer: "All packages include professional guide service, private luxury lodging, chef-prepared meals, beverages, field dressing, cape preparation for taxidermy, and meat quartering for transport."
+  },
+  {
+    question: "Can you hunt exotic game year-round in Texas?",
+    answer: "Yes. In Texas, non-native exotic species—including Axis Deer, Blackbuck Antelope, Aoudad, and Red Stag—can be hunted year-round with no state bag limits or closed seasons."
+  },
+  {
+    question: "How far is Miller Double A Ranch from DFW Airport?",
+    answer: "The ranch is located near Decatur in Wise County, Texas—approximately 45 to 60 minutes northwest of Dallas/Fort Worth International Airport (DFW)."
+  },
+  {
+    question: "How are Whitetail trophy fees calculated?",
+    answer: "Whitetail hunts are priced according to gross Boone and Crockett (B&C) antler scores, starting at management buck classifications up to 200+ inch trophy class bucks."
+  }
+];
+
+const { faqs = defaultFAQs } = Astro.props;
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer
+    }
+  }))
+};
+---
+
+<div class="space-y-4">
+  {faqs.map((faq, index) => (
+    <details class="group bg-stone-900 border border-stone-800 rounded-xl p-5 open:border-amber-700/60 transition-all duration-200">
+      <summary class="flex items-center justify-between cursor-pointer list-none text-stone-100 font-medium text-sm sm:text-base font-serif select-none">
+        <span class="pr-4 flex items-center gap-3">
+          <span class="text-amber-500 font-sans text-xs font-bold w-6 h-6 rounded-full bg-amber-950/80 border border-amber-800/60 flex items-center justify-center flex-shrink-0">
+            {index + 1}
+          </span>
+          {faq.question}
+        </span>
+        <span class="ml-2 flex-shrink-0 text-amber-400 group-open:rotate-180 transition-transform duration-200">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+          </svg>
+        </span>
+      </summary>
+      <div class="mt-3.5 pt-3.5 border-t border-stone-800/80 text-xs sm:text-sm text-stone-300 leading-relaxed font-sans pl-9">
+        <p>{faq.answer}</p>
+      </div>
+    </details>
+  ))}
+
+  <!-- Programmatic FAQPage JSON-LD -->
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
+</div>

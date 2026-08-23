@@ -1,0 +1,169 @@
+---
+interface Props {
+  title?: string;
+  subtitle?: string;
+  defaultSpecies?: string;
+}
+
+const {
+  title = "Reserve Your Texas Trophy Hunt",
+  subtitle = "Lock in your preferred dates for the 2026–2027 season. Our hunt coordinator will contact you within 24 hours.",
+  defaultSpecies = "whitetail"
+} = Astro.props;
+---
+
+<div class="bg-stone-900 border border-amber-900/40 rounded-2xl p-6 sm:p-8 shadow-2xl relative overflow-hidden">
+  <!-- Decorative background glow -->
+  <div class="absolute -top-24 -right-24 w-48 h-48 bg-amber-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+  <div class="mb-6">
+    <span class="text-[11px] font-bold uppercase tracking-widest text-amber-400 bg-amber-950/60 border border-amber-800/50 px-2.5 py-1 rounded">
+      Direct Ranch Booking
+    </span>
+    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mt-3 tracking-wide">
+      {title}
+    </h3>
+    <p class="text-xs sm:text-sm text-stone-400 mt-2 leading-relaxed">
+      {subtitle}
+    </p>
+  </div>
+
+  <form
+    name="ranch-booking"
+    method="POST"
+    data-netlify="true"
+    netlify-honeypot="bot-field"
+    action="/contact?success=true"
+    class="space-y-4 text-stone-200"
+  >
+    <input type="hidden" name="form-name" value="ranch-booking" />
+    
+    <!-- Honeypot anti-spam field -->
+    <p class="hidden">
+      <label>Do not fill: <input name="bot-field" /></label>
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Full Name <span class="text-red-400">*</span>
+        </label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          required
+          placeholder="e.g., John Doe"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 placeholder-stone-600 transition"
+        />
+      </div>
+
+      <div>
+        <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Phone Number <span class="text-red-400">*</span>
+        </label>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          required
+          placeholder="(555) 000-0000"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 placeholder-stone-600 transition"
+        />
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Email Address <span class="text-red-400">*</span>
+        </label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          required
+          placeholder="hunter@example.com"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 placeholder-stone-600 transition"
+        />
+      </div>
+
+      <div>
+        <label for="species" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Target Species
+        </label>
+        <select
+          id="species"
+          name="species"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 transition"
+        >
+          <option value="whitetail" selected={defaultSpecies === 'whitetail'}>Trophy Whitetail Deer (B&C Classified)</option>
+          <option value="axis" selected={defaultSpecies === 'axis'}>Axis Deer (Year-Round Trophy)</option>
+          <option value="blackbuck" selected={defaultSpecies === 'blackbuck'}>Blackbuck Antelope (Spiral Horn)</option>
+          <option value="aoudad" selected={defaultSpecies === 'aoudad'}>Aoudad (Barbary Sheep Ram)</option>
+          <option value="red-stag" selected={defaultSpecies === 'red-stag'}>Red Stag Trophy Bull</option>
+          <option value="corporate" selected={defaultSpecies === 'corporate'}>Corporate / Executive Group Buyout</option>
+          <option value="combo">Multi-Species Combo Package</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      <div>
+        <label for="hunters-count" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Party Size
+        </label>
+        <select
+          id="hunters-count"
+          name="hunters-count"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 transition"
+        >
+          <option value="1">1 Hunter (1-on-1 Guide)</option>
+          <option value="2">2 Hunters (2-on-1 Guide)</option>
+          <option value="3-4">3–4 Hunters (Small Group)</option>
+          <option value="5+">5+ Hunters (Corporate Buyout)</option>
+          <option value="non-hunter-observer">Hunter + Non-Hunting Observer</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="timeframe" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+          Preferred Season / Month
+        </label>
+        <input
+          type="text"
+          id="timeframe"
+          name="timeframe"
+          placeholder="e.g., October 2026, Early Rut, Spring"
+          class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 placeholder-stone-600 transition"
+        />
+      </div>
+    </div>
+
+    <div>
+      <label for="notes" class="block text-xs font-semibold uppercase tracking-wider text-amber-200/90 mb-1.5">
+        Custom Requests & Target Score Goals
+      </label>
+      <textarea
+        id="notes"
+        name="notes"
+        rows="3"
+        placeholder="Tell us about desired antler class (e.g. 180+ Whitetail), dietary preferences, weapon of choice (Rifle / Bow), or group lodging requirements..."
+        class="w-full bg-stone-950 border border-stone-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 rounded-lg p-3 text-sm text-stone-100 placeholder-stone-600 transition"
+      ></textarea>
+    </div>
+
+    <div class="pt-2">
+      <button
+        type="submit"
+        class="w-full bg-gradient-to-r from-amber-700 via-amber-800 to-amber-900 text-amber-100 py-3.5 px-6 rounded-xl font-bold uppercase tracking-widest text-sm shadow-xl hover:from-amber-600 hover:to-amber-800 border border-amber-600/50 transition-all duration-300 transform hover:-translate-y-0.5"
+      >
+        Request Hunt Dates & Availability
+      </button>
+    </div>
+
+    <p class="text-[11px] text-stone-500 text-center">
+      Zero spam guarantee. 50% deposit required upon confirmation to secure dates.
+    </p>
+  </form>
+</div>

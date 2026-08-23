@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PricingTable from '../components/PricingTable.astro';
+import BookingForm from '../components/BookingForm.astro';
+import FAQAccordion from '../components/FAQAccordion.astro';
+
+const pricingFAQs = [
+  {
+    question: "Are there any hidden trophy fees or kill fees?",
+    answer: "No. Miller Double A Ranch operates on 100% price transparency. Your package rate is determined by the agreed B&C gross score tier or exotic species rate. There are zero surprise ranch fees."
+  },
+  {
+    question: "What is the deposit policy to hold hunting dates?",
+    answer: "A 50% non-refundable deposit is required at the time of booking to secure your preferred calendar dates and dedicated guide. The remaining balance is due upon harvest/completion of the hunt."
+  },
+  {
+    question: "What happens if a hunter wounds an animal?",
+    answer: "Every effort is made by our guides and tracking dogs to recover wounded game. In accordance with Texas wildlife standards, drawing blood or hitting an animal constitutes a harvest, and the trophy fee is assessed based on the estimated field score."
+  },
+  {
+    question: "Can I add feral hog or predator hunting to my package?",
+    answer: "Yes! Feral hogs and predators (coyotes, bobcats) may be harvested at no additional trophy fee during any booked trophy whitetail or exotic hunt package."
+  }
+];
+---
+
+<BaseLayout
+  title="Texas Hunting Ranch Prices & All-Inclusive Packages | Miller Double A"
+  description="Transparent Texas hunting ranch prices. Boone & Crockett whitetail score tiers (140 to 200+ inch), exotic rates, 5-star lodging, and zero hidden trophy fees."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-950/70 border border-amber-800/60 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-4">
+        100% Score & Pricing Transparency
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        All-Inclusive Texas Hunting Packages & Rates
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl mx-auto leading-relaxed">
+        Transparent Boone & Crockett whitetail score tiers and year-round exotic hunting rates. Includes luxury private lodge accommodations, chef dining, master guide service, and complete game prep.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <PricingTable highlightSpecies="all" />
+    </div>
+  </section>
+
+  <!-- Add-ons & Policy Grid -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-xs sm:text-sm text-stone-300">
+        <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
+          <h3 class="font-serif text-lg font-bold text-amber-200 mb-2">Non-Hunting Observers</h3>
+          <p class="text-stone-400 leading-relaxed">
+            Spouses, children, or non-hunting companions are welcomed at <strong>$250/night</strong>, including private suite accommodations, all gourmet meals, open bar, and blind observation privileges.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
+          <h3 class="font-serif text-lg font-bold text-amber-200 mb-2">Complimentary Predator Hunting</h3>
+          <p class="text-stone-400 leading-relaxed">
+            Every booked trophy package includes complimentary hunting for unlimited feral hogs, coyotes, and predators during your scheduled hunt sits at no additional charge.
+          </p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-stone-900 border border-stone-800">
+          <h3 class="font-serif text-lg font-bold text-amber-200 mb-2">Taxidermy & Meat Shipping</h3>
+          <p class="text-stone-400 leading-relaxed">
+            We partner with premier Texas wildlife taxidermists and local USDA meat processors. We can ship antlers, capes, and vacuum-sealed processed venison directly to your home.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Pricing & Booking Policy FAQs
+      </h2>
+      <FAQAccordion faqs={pricingFAQs} />
+    </div>
+  </section>
+
+  <!-- Reservation CTA -->
+  <section class="py-16 bg-stone-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <BookingForm
+        title="Lock in Your Season Rates Today"
+        subtitle="Dates are allocated on a first-come, first-served basis with 50% deposit."
+      />
+    </div>
+  </section>
+</BaseLayout>

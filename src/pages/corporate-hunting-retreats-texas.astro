@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BookingForm from '../components/BookingForm.astro';
+import FAQAccordion from '../components/FAQAccordion.astro';
+
+const corpFAQs = [
+  {
+    question: "What group size can the lodge accommodate for corporate retreats?",
+    answer: "Our luxury lodge accommodates executive groups from 4 to 12+ guests with private suites, dedicated en-suite bathrooms, and expansive indoor/outdoor gathering spaces."
+  },
+  {
+    question: "Can our corporate group hunt multiple species during the same retreat?",
+    answer: "Yes. Corporate packages can be fully customized with combinations of trophy whitetail, axis deer, blackbuck, aoudad, or red stag tags tailored to each executive's preference."
+  },
+  {
+    question: "Are meeting facilities and high-speed Wi-Fi available?",
+    answer: "Yes, our executive lodge features high-speed commercial Wi-Fi, large presentation monitors, private conference tables, and comfortable lounge seating for strategy sessions."
+  },
+  {
+    question: "How are airport transfers arranged from DFW?",
+    answer: "We are located 45 to 60 minutes northwest of DFW International Airport. Private luxury shuttle and executive black car coordination can be arranged directly by our ranch concierge."
+  }
+];
+---
+
+<BaseLayout
+  title="Corporate Hunting Retreats Texas | Executive Ranch Buyouts DFW"
+  description="All-inclusive corporate hunting packages in North Texas. Exclusive lodge buyouts, chef dining, private suites, and world-class guided hunting 45 min from DFW."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Corporate Hunting Retreats</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Corporate Hunting Retreats in North Texas
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Elevate your executive team building and client entertainment. Private 5-star lodge buyouts, custom chef-prepared dining, and world-class guided hunting in Wise County.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 100% Exclusive Ranch Buyout</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Private Executive Master Suites</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Custom Multi-Species Tag Packages</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 45 Min from DFW Airport</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              Where Executive Business Meets Texas Outdoor Heritage
+            </h2>
+            <p>
+              Miller Double A Ranch provides the premier corporate hunting experience in the Dallas–Fort Worth region. Whether rewarding your top performers, hosting key clients, or conducting quarterly board meetings, our private ranch estate ensures complete privacy, bespoke service, and unforgettable memories.
+            </p>
+            <p class="mt-4">
+              Our culinary team crafts customized multi-course Texas steak dinners, paired wine selections, and gourmet wild game appetizers, while our master guides ensure every hunter in your party enjoys safe, personalized 1-on-1 or 2-on-1 attention in the field.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-xl bg-stone-950 border border-stone-800">
+              <strong class="text-amber-300 block font-serif text-base mb-1">Total Estate Buyout</strong>
+              Your company enjoys exclusive access to the lodge, conference spaces, private shooting range, and entire hunting acreage.
+            </div>
+            <div class="p-5 rounded-xl bg-stone-950 border border-stone-800">
+              <strong class="text-amber-300 block font-serif text-base mb-1">Turnkey Logistics</strong>
+              From airport ground transfers to custom-branded gift packages and professional taxidermy shipping, we handle every detail.
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <BookingForm
+            title="Inquire: Corporate Buyout"
+            subtitle="Custom group rates & bespoke itineraries."
+            defaultSpecies="corporate"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Corporate Retreat FAQs
+      </h2>
+      <FAQAccordion faqs={corpFAQs} />
+    </div>
+  </section>
+</BaseLayout>

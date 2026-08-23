@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookingForm from '../../components/BookingForm.astro';
+import PricingTable from '../../components/PricingTable.astro';
+import FAQAccordion from '../../components/FAQAccordion.astro';
+
+const whitetailFAQs = [
+  {
+    question: "What Boone and Crockett scores can I expect on a whitetail hunt?",
+    answer: "Our intensely managed genetic lines produce bucks ranging from 140-inch gross management class up to 200+ inch super trophy giants with wide spreads, tall tines, and massive circumference."
+  },
+  {
+    question: "What is the hunting style for Texas trophy whitetails at the ranch?",
+    answer: "Hunts are conducted from custom-built, insulated, and heated elevated blinds overlooking strategic food plots, oak ridges, and senderos, as well as safari-style scouting in high-tech ranch UTVs."
+  },
+  {
+    question: "What licenses are required for out-of-state whitetail hunters?",
+    answer: "Non-resident hunters require a Non-Resident General Hunting License (Type 105) from Texas Parks and Wildlife Department (TPWD)."
+  },
+  {
+    question: "How is my buck cared for after the shot?",
+    answer: "Your guide immediately recovers, tags, and transports your buck to our commercial walk-in cooler facility, where we complete field dressing, professional caping for shoulder or European mounts, and quartering of all venison."
+  }
+];
+---
+
+<BaseLayout
+  title="Texas Trophy Whitetail Hunts | Decatur TX Boone & Crockett Packages"
+  description="Book premier Texas trophy whitetail hunting packages in Decatur, TX. 140 to 200+ inch Boone and Crockett bucks, 1-on-1 guiding, and luxury lodging 45 min from DFW."
+>
+  <!-- Hero Section -->
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/pricing-packages" class="hover:underline">Guided Hunts</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Trophy Whitetail</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Texas Trophy Whitetail Hunting in Decatur, Texas
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        Pursue mature 140" to 200"+ Boone & Crockett bucks on intensively managed North Texas wildlife acreage. Complete 1-on-1 guide service, heated blind setups, and all-inclusive luxury accommodations.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-4 text-xs font-semibold text-amber-300">
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 140"–200"+ B&C Score Classes</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; Season: October – February</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 1-on-1 Dedicated Guiding</span>
+        <span class="px-3 py-1.5 rounded-lg bg-stone-900 border border-stone-800">&bull; 45 Min from DFW Airport</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Content & Strategy -->
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2 space-y-8 text-stone-300 leading-relaxed text-sm sm:text-base">
+          <div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-4">
+              World-Class Whitetail Genetics & Habitat Management
+            </h2>
+            <p>
+              At Miller Double A Ranch, our Texas high fence whitetail packages represent years of dedicated wildlife biology, selective breeding, and year-round nutrition. Situated in the fertile oak savannas of Wise County, our deer herd thrives on high-protein feed rations, lush winter wheat food plots, and dense native brush corridors.
+            </p>
+            <p class="mt-4">
+              Whether you are hunting a classic wide-framed 10-pointer or a massive non-typical buck with split brow tines and drop points, our hunting guides know each resident buck intimately from year-round trail camera scouting.
+            </p>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-stone-950 border border-amber-900/50">
+            <h3 class="font-serif text-xl font-bold text-amber-200 mb-3">
+              The Hunt Experience: Blinds, Scouting & Guiding
+            </h3>
+            <ul class="space-y-3 text-xs sm:text-sm text-stone-300">
+              <li class="flex items-start gap-2">
+                <span class="text-amber-500 font-bold">&check;</span>
+                <span><strong>Heated Executive Blinds:</strong> Spacious, fully carpeted, insulated fiberglass blinds with whisper-glide glass windows and shooting rests.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-amber-500 font-bold">&check;</span>
+                <span><strong>1-on-1 Master Guide:</strong> Your guide assists with real-time field scoring, range estimation, shot placement, and video/photo recording.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-amber-500 font-bold">&check;</span>
+                <span><strong>Complete Harvest Care:</strong> Immediate gutting, skinning, shoulder caping for your taxidermist, and quartering stored in our commercial cooler.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Educational Cross-Link -->
+          <div class="p-4 rounded-xl bg-amber-950/30 border border-amber-800/40 text-xs sm:text-sm">
+            <strong class="text-amber-300 block mb-1">Want to learn how we measure antlers?</strong>
+            Read our comprehensive guide on <a href="/blog/trophy-whitetail-scoring-boone-and-crockett-guide" class="text-amber-400 underline font-semibold hover:text-amber-300">Boone & Crockett Antler Scoring for Texas Whitetails</a>.
+          </div>
+        </div>
+
+        <!-- Sidebar CTA -->
+        <div>
+          <BookingForm
+            title="Book Whitetail Hunt"
+            subtitle="Secure your 2026–2027 rut dates today."
+            defaultSpecies="whitetail"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Matrix Section -->
+  <section class="py-16 bg-stone-950 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-950/60 border border-amber-800/60 px-3 py-1 rounded">
+          Transparent Matrix
+        </span>
+        <h2 class="font-serif text-3xl font-bold text-stone-100 mt-2">
+          Texas Whitetail Trophy Fee Schedule
+        </h2>
+      </div>
+
+      <PricingTable highlightSpecies="whitetail" />
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mb-8 text-center">
+        Whitetail Hunting FAQs
+      </h2>
+      <FAQAccordion faqs={whitetailFAQs} />
+    </div>
+  </section>
+</BaseLayout>

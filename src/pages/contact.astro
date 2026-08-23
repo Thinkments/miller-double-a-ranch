@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BookingForm from '../components/BookingForm.astro';
+
+const isSuccess = Astro.url.searchParams.get('success') === 'true';
+---
+
+<BaseLayout
+  title="Contact & Hunt Date Reservations | Miller Double A Ranch Decatur TX"
+  description="Contact Miller Double A Ranch in Decatur, Texas. Inquire about trophy whitetail and exotic hunting date availability, corporate packages, or driving directions from DFW."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-950/70 border border-amber-800/60 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-4">
+        Direct Ranch Inquiries
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Contact & Hunt Reservations
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed">
+        Speak directly with our hunt coordinators and wildlife biologists to customize your guided hunt or corporate retreat in North Texas.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      {isSuccess && (
+        <div class="mb-10 p-6 rounded-2xl bg-emerald-950/80 border border-emerald-500/60 text-emerald-100 flex items-start gap-4">
+          <svg class="w-6 h-6 text-emerald-400 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+          </svg>
+          <div>
+            <h3 class="font-serif text-lg font-bold text-emerald-200">Thank You! Your Reservation Request Has Been Received.</h3>
+            <p class="text-sm text-emerald-300/90 mt-1">
+              Our ranch hunt coordinator will review your species and date preferences and contact you by phone or email within 24 hours.
+            </p>
+          </div>
+        </div>
+      )}
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <!-- Contact Information & Logistics -->
+        <div class="space-y-8 text-xs sm:text-sm text-stone-300">
+          <div class="p-6 rounded-2xl bg-stone-950 border border-stone-800 shadow-xl">
+            <h3 class="font-serif text-lg font-bold text-amber-200 mb-4 uppercase tracking-wider">
+              Ranch Headquarters
+            </h3>
+            
+            <div class="space-y-4">
+              <div>
+                <strong class="text-stone-100 block">Physical Location:</strong>
+                Miller Double A Ranch<br />
+                Decatur / Wise County, Texas 76234
+              </div>
+
+              <div>
+                <strong class="text-stone-100 block">Direct Phone & Hunt Desk:</strong>
+                <a href="tel:9400000000" class="text-amber-400 font-semibold hover:underline">
+                  (940) 627-HUNT (4868)
+                </a>
+              </div>
+
+              <div>
+                <strong class="text-stone-100 block">Email Reservations:</strong>
+                <a href="mailto:info@millerdoublearanch.com" class="text-amber-400 font-semibold hover:underline">
+                  info@millerdoublearanch.com
+                </a>
+              </div>
+
+              <div>
+                <strong class="text-stone-100 block">Operating Hours:</strong>
+                Monday – Sunday: 7:00 AM – 9:00 PM CST
+              </div>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-2xl bg-stone-950 border border-stone-800 shadow-xl">
+            <h3 class="font-serif text-lg font-bold text-amber-200 mb-3 uppercase tracking-wider">
+              Travel & Airport Access
+            </h3>
+            <ul class="space-y-2 text-stone-400 leading-relaxed">
+              <li>&bull; <strong class="text-stone-200">DFW International Airport (DFW):</strong> 45–60 minutes via US-287 N.</li>
+              <li>&bull; <strong class="text-stone-200">Dallas Love Field (DAL):</strong> ~65 minutes.</li>
+              <li>&bull; <strong class="text-stone-200">Decatur Municipal Airport (KLUD):</strong> 15 minutes (Private Aviation & Charters).</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="lg:col-span-2">
+          <BookingForm
+            title="Request Hunt Dates & Availability"
+            subtitle="Complete the form below to initiate your booking."
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

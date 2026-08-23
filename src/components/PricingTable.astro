@@ -1,0 +1,161 @@
+---
+interface Props {
+  highlightSpecies?: 'all' | 'whitetail' | 'exotics';
+}
+
+const { highlightSpecies = 'all' } = Astro.props;
+
+const whitetailTiers = [
+  { class: 'Management Buck', score: 'Up to 149" Gross B&C', price: '$3,500', days: '3 Days / 2 Nights', guide: '1-on-1 or 2-on-1', popular: false },
+  { class: 'Trophy Class I', score: '150" – 169" Gross B&C', price: '$5,500', days: '3 Days / 2 Nights', guide: '1-on-1 Dedicated', popular: false },
+  { class: 'Texas Gold Trophy', score: '170" – 189" Gross B&C', price: '$7,500', days: '3 Days / 2 Nights', guide: '1-on-1 Dedicated', popular: true },
+  { class: 'Monster Trophy Class', score: '190" – 199" Gross B&C', price: '$9,500', days: '4 Days / 3 Nights', guide: '1-on-1 Senior Guide', popular: false },
+  { class: 'Super Trophy 200"+', score: '200" – 220"+ Gross B&C', price: 'Call for Pricing', days: '4 Days / 3 Nights', guide: 'Master Biologist Guide', popular: false },
+];
+
+const exoticTiers = [
+  { species: 'Trophy Axis Deer Buck', benchmark: '30"–35"+ Beam Length', price: '$4,250', season: 'Year-Round (Best May–Aug)', tags: 'TPWD 5-Day Special' },
+  { species: 'Trophy Blackbuck Antelope', benchmark: '18"–22"+ Heavy Spirals', price: '$3,850', season: 'Year-Round', tags: 'TPWD 5-Day Special' },
+  { species: 'Trophy Aoudad Ram', benchmark: '28"–32"+ Chaps & Mass', price: '$4,500', season: 'Year-Round (Best Fall/Winter)', tags: 'TPWD 5-Day Special' },
+  { species: 'Trophy Red Stag Bull', benchmark: 'Heavy Antler Crowns', price: '$6,500+', season: 'Aug–Oct (Roar Season)', tags: 'TPWD 5-Day Special' },
+];
+---
+
+<div class="space-y-12">
+  { (highlightSpecies === 'all' || highlightSpecies === 'whitetail') && (
+    <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden shadow-2xl">
+      <div class="bg-gradient-to-r from-amber-950 via-stone-900 to-stone-950 p-6 sm:p-8 border-b border-amber-900/40">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Official B&C Matrix</span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mt-1">
+              Texas Trophy Whitetail Pricing
+            </h3>
+            <p class="text-xs sm:text-sm text-stone-400 mt-1">
+              Transparent tier pricing based on Boone and Crockett gross green antler scores. No surprise trophy fees.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-amber-950/80 border border-amber-800/60 px-3 py-1.5 rounded-lg text-xs text-amber-300">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span>100% Score Transparency</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm text-stone-300">
+          <thead class="bg-stone-950/90 text-stone-400 uppercase text-[11px] tracking-wider border-b border-stone-800">
+            <tr>
+              <th scope="col" class="px-6 py-4 font-semibold">Trophy Class</th>
+              <th scope="col" class="px-6 py-4 font-semibold">B&C Gross Score</th>
+              <th scope="col" class="px-6 py-4 font-semibold">Hunt Duration</th>
+              <th scope="col" class="px-6 py-4 font-semibold">Guide Ratio</th>
+              <th scope="col" class="px-6 py-4 font-semibold text-right">All-Inclusive Rate</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-800/60">
+            {whitetailTiers.map((tier) => (
+              <tr class={`transition-colors hover:bg-amber-950/20 ${tier.popular ? 'bg-amber-950/30' : ''}`}>
+                <td class="px-6 py-4 font-medium text-stone-100 flex items-center gap-2">
+                  <span>{tier.class}</span>
+                  {tier.popular && (
+                    <span class="px-2 py-0.5 text-[10px] font-bold bg-amber-600/80 text-amber-100 rounded-full uppercase tracking-wider">
+                      Most Popular
+                    </span>
+                  )}
+                </td>
+                <td class="px-6 py-4 text-amber-200 font-semibold">{tier.score}</td>
+                <td class="px-6 py-4 text-stone-400">{tier.days}</td>
+                <td class="px-6 py-4 text-stone-400">{tier.guide}</td>
+                <td class="px-6 py-4 text-right font-bold text-amber-300 font-serif text-base">{tier.price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )}
+
+  { (highlightSpecies === 'all' || highlightSpecies === 'exotics') && (
+    <div class="bg-stone-900 border border-stone-800 rounded-2xl overflow-hidden shadow-2xl">
+      <div class="bg-gradient-to-r from-stone-900 via-amber-950 to-stone-950 p-6 sm:p-8 border-b border-amber-900/40">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Year-Round Texas Opportunities</span>
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-stone-100 mt-1">
+            Texas Exotic Trophy Rates
+          </h3>
+          <p class="text-xs sm:text-sm text-stone-400 mt-1">
+            No closed season or state bag limits on exotic species. Non-resident hunters require only a $48 TPWD 5-day special license.
+          </p>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm text-stone-300">
+          <thead class="bg-stone-950/90 text-stone-400 uppercase text-[11px] tracking-wider border-b border-stone-800">
+            <tr>
+              <th scope="col" class="px-6 py-4 font-semibold">Exotic Species</th>
+              <th scope="col" class="px-6 py-4 font-semibold">Trophy Benchmark</th>
+              <th scope="col" class="px-6 py-4 font-semibold">Prime Timing</th>
+              <th scope="col" class="px-6 py-4 font-semibold">License Required</th>
+              <th scope="col" class="px-6 py-4 font-semibold text-right">Package Rate</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-stone-800/60">
+            {exoticTiers.map((tier) => (
+              <tr class="transition-colors hover:bg-amber-950/20">
+                <td class="px-6 py-4 font-medium text-stone-100">{tier.species}</td>
+                <td class="px-6 py-4 text-amber-200">{tier.benchmark}</td>
+                <td class="px-6 py-4 text-stone-400">{tier.season}</td>
+                <td class="px-6 py-4 text-stone-400">{tier.tags}</td>
+                <td class="px-6 py-4 text-right font-bold text-amber-300 font-serif text-base">{tier.price}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )}
+
+  <!-- Inclusions Card -->
+  <div class="bg-stone-950 border border-amber-900/50 rounded-2xl p-6 sm:p-8">
+    <h4 class="font-serif text-lg font-bold text-amber-200 uppercase tracking-wider mb-4">
+      What Every Hunt Package Includes:
+    </h4>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-stone-300">
+      <div class="flex items-start space-x-3">
+        <span class="text-amber-500 font-bold text-base">&check;</span>
+        <div>
+          <strong class="text-stone-100 block">5-Star Lodge & Meals:</strong>
+          Luxury private room accommodations, chef-prepared Texas fare, open bar & appetizers.
+        </div>
+      </div>
+      <div class="flex items-start space-x-3">
+        <span class="text-amber-500 font-bold text-base">&check;</span>
+        <div>
+          <strong class="text-stone-100 block">Dedicated Guiding:</strong>
+          Professional 1-on-1 or 2-on-1 guide service, high-tech UTV transport, and scouted blinds.
+        </div>
+      </div>
+      <div class="flex items-start space-x-3">
+        <span class="text-amber-500 font-bold text-base">&check;</span>
+        <div>
+          <strong class="text-stone-100 block">Game Care & Taxidermy Prep:</strong>
+          Professional field dressing, caping for shoulder mount, skinning, and meat quartering/chilling.
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-6 pt-6 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-400 gap-4">
+      <div>
+        <p><strong class="text-stone-200">Non-Hunting Guests / Observers:</strong> $250/night (Includes full lodging and chef dining).</p>
+        <p><strong class="text-stone-200">Deposit & Reservation:</strong> 50% non-refundable deposit required upon booking date confirmation.</p>
+      </div>
+      <a href="/contact" class="px-5 py-2.5 rounded-lg bg-amber-700 hover:bg-amber-600 text-stone-100 font-bold uppercase tracking-wider text-xs whitespace-nowrap transition">
+        Inquire For Dates
+      </a>
+    </div>
+  </div>
+</div>

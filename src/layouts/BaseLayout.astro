@@ -1,0 +1,116 @@
+---
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  article?: boolean;
+}
+
+const {
+  title,
+  description,
+  image = "/assets/hero.jpg",
+  article = false,
+} = Astro.props;
+
+const isProduction = import.meta.env.CONTEXT === 'production' || import.meta.env.PROD;
+const siteUrl = Astro.site ? Astro.site.toString().replace(/\/$/, '') : 'https://www.millerdoublearanch.com';
+const canonicalURL = new URL(Astro.url.pathname, siteUrl);
+const fullImageUrl = image.startsWith('http') ? image : `${siteUrl}${image}`;
+
+const baseSchemaGraph = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#business`,
+      "name": "Miller Double A Ranch",
+      "url": siteUrl,
+      "logo": `${siteUrl}/assets/logo.png`,
+      "image": `${siteUrl}/assets/hero.jpg`,
+      "description": "Premier trophy whitetail deer and exotic hunting ranch offering guided hunts and private luxury lodging near Decatur, Texas.",
+      "telephone": "+1-940-000-0000",
+      "priceRange": "$$$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Decatur",
+        "addressRegion": "TX",
+        "postalCode": "76234",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "33.2343",
+        "longitude": "-97.5864"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Decatur" },
+        { "@type": "AdministrativeArea", "name": "Wise County" },
+        { "@type": "AdministrativeArea", "name": "Dallas-Fort Worth Metroplex" },
+        { "@type": "State", "name": "Texas" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      "url": siteUrl,
+      "name": "Miller Double A Ranch",
+      "publisher": {
+        "@id": `${siteUrl}/#business`
+      }
+    }
+  ]
+};
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-stone-950 text-stone-100 antialiased">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | Miller Double A Ranch</title>
+    <meta name="description" content={description} />
+
+    <!-- Google Search Console / Environment-Aware Indexation -->
+    {isProduction ? (
+      <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    ) : (
+      <meta name="robots" content="noindex, nofollow" />
+    )}
+
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Miller Double A Ranch Hunting Journal" href="/rss.xml" />
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content={article ? "article" : "website"} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={`${title} | Miller Double A Ranch`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={fullImageUrl} />
+    <meta property="og:site_name" content="Miller Double A Ranch" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content={canonicalURL} />
+    <meta name="twitter:title" content={`${title} | Miller Double A Ranch`} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={fullImageUrl} />
+
+    <!-- LocalBusiness & WebSite Entity Schema Graph -->
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(baseSchemaGraph)} />
+
+    <slot name="schema" />
+  </head>
+  <body class="min-h-screen flex flex-col bg-stone-950 font-sans selection:bg-amber-800 selection:text-amber-100">
+    <Navigation />
+    <main class="flex-grow">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

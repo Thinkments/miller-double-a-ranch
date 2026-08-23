@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BookingForm from '../components/BookingForm.astro';
+
+const amenities = [
+  {
+    title: "Private Master Guest Suites",
+    desc: "Plush king and queen beds, high-thread-count linens, private en-suite stone bathrooms, climate control, and high-speed Wi-Fi."
+  },
+  {
+    title: "Executive Chef Dining",
+    desc: "Made-to-order hearty southern breakfasts, gourmet lunches, Texas ribeye and filet mignon dinners, and fireside wild game appetizers."
+  },
+  {
+    title: "Great Room & Open Bar",
+    desc: "Vaulted timber ceilings, massive native stone wood-burning fireplace, premium leather seating, 85-inch 4K sports display, and fully stocked bar."
+  },
+  {
+    title: "Private 100-Yard Range",
+    desc: "Covered shooting benches, lead sleds, Caldwell rests, and steel/paper targets for rifle zero verification upon arrival."
+  },
+  {
+    title: "Commercial Game Facility",
+    desc: "Walk-in aging cooler, electric hoists, stainless steel meat processing station, and taxidermy cape salting and prep."
+  },
+  {
+    title: "Lakeside Deck & Firepit",
+    desc: "Expansive covered patio overlooking ranch water, complete with comfortable rocking chairs and outdoor fire ring for evening storytelling."
+  }
+];
+---
+
+<BaseLayout
+  title="Luxury Lodge & Ranch Amenities | Miller Double A Ranch Decatur TX"
+  description="Experience 5-star hunting lodge accommodations in Decatur, Texas. Private guest suites, executive chef dining, commercial cooler, and private shooting range."
+>
+  <section class="relative py-20 bg-stone-950 border-b border-amber-900/40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-amber-400 mb-4">
+        <a href="/" class="hover:underline">Home</a>
+        <span>&rsaquo;</span>
+        <span class="text-stone-300">Lodging & Amenities</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-100 tracking-tight leading-tight mb-6">
+        Luxury Lodge & Ranch Amenities
+      </h1>
+      
+      <p class="text-stone-300 text-base sm:text-xl max-w-3xl leading-relaxed">
+        World-class hunting deserves five-star hospitality. Relax in luxury private master suites, savor chef-prepared Texas steaks, and enjoy true southern ranch comfort.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-900/40 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-950/60 border border-amber-800/60 px-3 py-1 rounded">
+          All-Inclusive Luxury
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-100 mt-3">
+          Five-Star Comfort in the Texas Timber
+        </h2>
+        <p class="text-stone-400 text-sm sm:text-base mt-2">
+          From the moment you arrive, every detail of your stay is handled with personalized attention and authentic Texas hospitality.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {amenities.map((item) => (
+          <div class="bg-stone-950 border border-stone-800 rounded-2xl p-6 hover:border-amber-700/60 transition-all duration-300 shadow-xl">
+            <h3 class="font-serif text-xl font-bold text-amber-200 mb-2">
+              {item.title}
+            </h3>
+            <p class="text-stone-400 text-xs sm:text-sm leading-relaxed">
+              {item.desc}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-stone-950">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <BookingForm
+        title="Reserve Your Stay & Hunt Dates"
+        subtitle="Non-hunting observers are welcomed at $250/night all-inclusive."
+      />
+    </div>
+  </section>
+</BaseLayout>
