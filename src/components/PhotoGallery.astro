@@ -8,27 +8,47 @@ interface Props {
 const {
   title = "Ranch Life & Trophy Harvest Gallery",
   subtitle = "A glimpse of the world-class wildlife, luxury lodge hospitality, and memorable harvests at Miller Double A Ranch.",
-  limit = 12
+  limit = 36
 } = Astro.props;
 
 // Curated high-res authentic photos from the ranch
 const galleryItems = [
-  { src: "/assets/ranch/ranch-photo-09.jpg", title: "Trophy Red Stag Bull Harvest", tag: "Trophy Stags" },
-  { src: "/assets/ranch/ranch-photo-03.jpg", title: "Texas Trophy Whitetail Buck", tag: "Whitetail" },
-  { src: "/assets/ranch/ranch-photo-04.jpg", title: "Monster Whitetail Genetics", tag: "Whitetail" },
-  { src: "/assets/ranch/ranch-photo-05.jpg", title: "Texas High Fence Whitetail", tag: "Whitetail" },
-  { src: "/assets/ranch/ranch-photo-10.jpg", title: "North Texas Bird & Dove Hunting", tag: "Game Bird" },
-  { src: "/assets/ranch/ranch-photo-12.jpg", title: "Safari Hunting & Gear", tag: "Field Gear" },
-  { src: "/assets/ranch/ranch-photo-13.jpg", title: "1-on-1 Guided Field Experience", tag: "Guiding" },
-  { src: "/assets/ranch/ranch-photo-15.jpg", title: "Sunrise Over North Texas Timber", tag: "Ranch Scenery" },
-  { src: "/assets/ranch/ranch-photo-18.jpg", title: "Executive Blinds & Senderos", tag: "Ranch Habitat" },
-  { src: "/assets/ranch/ranch-photo-19.jpg", title: "Giant Eland & Exotic Game", tag: "Exotics" },
-  { src: "/assets/ranch/ranch-photo-22.JPG", title: "Trophy Axis Deer in Hard Horn", tag: "Axis Deer" },
-  { src: "/assets/ranch/ranch-photo-23.jpg", title: "Lodge Gathering & Fireside Hospitality", tag: "Lodge Life" },
-  { src: "/assets/ranch/ranch-photo-27.jpg", title: "Trophy Whitetail Antlers", tag: "B&C Bucks" },
-  { src: "/assets/ranch/ranch-photo-28.jpg", title: "Texas Blackbuck Antelope", tag: "Blackbuck" },
-  { src: "/assets/ranch/ranch-photo-29.jpg", title: "Aoudad Barbary Sheep Pursuit", tag: "Aoudad" },
-  { src: "/assets/ranch/ranch-photo-32.jpg", title: "Family Photo Safari & Wildlife Meet", tag: "Safari & Family" },
+  { src: "/assets/ranch/ranch-photo-09.jpg", title: "Trophy Red Stag Bull Harvest", tag: "Red Stag", category: "exotics" },
+  { src: "/assets/ranch/ranch-photo-03.jpg", title: "Texas Trophy Whitetail Buck", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-04.jpg", title: "Monster Whitetail Genetics", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-05.jpg", title: "Texas High Fence Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-22.JPG", title: "Trophy Axis Deer in Hard Horn", tag: "Axis Deer", category: "exotics" },
+  { src: "/assets/ranch/ranch-photo-27.jpg", title: "Trophy Whitetail Antlers & Mass", tag: "B&C Bucks", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-28.jpg", title: "Texas Blackbuck Antelope", tag: "Blackbuck", category: "exotics" },
+  { src: "/assets/ranch/ranch-photo-29.jpg", title: "Aoudad Barbary Sheep Pursuit", tag: "Aoudad", category: "exotics" },
+  { src: "/assets/ranch/ranch-photo-19.jpg", title: "Giant Eland & Exotic Wildlife", tag: "Giant Eland", category: "exotics" },
+  { src: "/assets/ranch/ranch-photo-23.jpg", title: "Lodge Gathering & Fireside Hospitality", tag: "Lodge Life", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-51.jpg", title: "Luxury Lodge Great Room", tag: "Great Room", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-52.jpg", title: "Executive Dining & Private Chef", tag: "Dining", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-53.jpg", title: "Private Guest Suite Master Bedroom", tag: "Suites", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-55.jpg", title: "Outdoor Lakeside Deck & Fire Pit", tag: "Deck & Fire Pit", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-56.jpg", title: "Game Room & Entertainment Lounge", tag: "Game Room", category: "lodge" },
+  { src: "/assets/ranch/ranch-photo-10.jpg", title: "North Texas Bird & Dove Hunting", tag: "Game Bird", category: "safari" },
+  { src: "/assets/ranch/ranch-photo-12.jpg", title: "Safari Hunting & Field Gear", tag: "Field Gear", category: "safari" },
+  { src: "/assets/ranch/ranch-photo-13.jpg", title: "1-on-1 Guided Field Experience", tag: "Guiding", category: "safari" },
+  { src: "/assets/ranch/ranch-photo-15.jpg", title: "Sunrise Over North Texas Timber", tag: "Ranch Scenery", category: "scenery" },
+  { src: "/assets/ranch/ranch-photo-18.jpg", title: "Executive Blinds & Managed Senderos", tag: "Ranch Habitat", category: "scenery" },
+  { src: "/assets/ranch/ranch-photo-32.jpg", title: "Family Photo Safari & Wildlife Meet", tag: "Safari & Family", category: "safari" },
+  { src: "/assets/ranch/ranch-photo-24.JPEG", title: "Wide 10-Point Whitetail Harvest", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-25.jpg", title: "Heavy Palmated Whitetail Trophy", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-26.jpg", title: "Mature Texas Trophy Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-30.jpg", title: "High-Scoring Non-Typical Buck", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-31.jpg", title: "Guided Whitetail Buck Harvest", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-33.jpg", title: "Heavy Brow Tines Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-34.jpg", title: "Deep Forked Trophy Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-35.jpg", title: "Texas Sunset Over Hunting Pastures", tag: "Sunset", category: "scenery" },
+  { src: "/assets/ranch/ranch-photo-36.jpg", title: "Wide Beam Texas Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-37.jpg", title: "North Texas Hardwood Timber", tag: "Scenery", category: "scenery" },
+  { src: "/assets/ranch/ranch-photo-38.jpg", title: "Heavy Mass Boone & Crockett Shooter", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-39.jpg", title: "Guided Hunter Whitetail Success", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-40.jpg", title: "Texas Brush Country Whitetail", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-41.jpg", title: "Executive Whitetail Trophy Hunt", tag: "Whitetail", category: "whitetail" },
+  { src: "/assets/ranch/ranch-photo-42.jpg", title: "Memorable Texas Ranch Harvest", tag: "Whitetail", category: "whitetail" },
 ];
 
 const displayItems = galleryItems.slice(0, limit);
@@ -37,7 +57,7 @@ const displayItems = galleryItems.slice(0, limit);
 <div class="space-y-8">
   <div class="text-center max-w-3xl mx-auto">
     <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-amber-950/70 border border-amber-800/60 px-3 py-1 rounded-full">
-      Authentic Ranch Photography
+      Authentic Ranch Photography ({displayItems.length} Featured)
     </span>
     <h2 class="font-serif text-3xl sm:text-4xl font-bold text-stone-100 mt-3">
       {title}
